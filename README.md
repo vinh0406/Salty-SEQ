@@ -42,8 +42,6 @@ SaltySeq là đồ án xây dựng pipeline dự báo căng thẳng cây trồng
 └── run_pipeline.py       # Entry point chạy pipeline dữ liệu
 ```
 
-Các file ngữ cảnh agent (`AGENTS.md`, `CLAUDE.md`, `.claude/`, `.agents/`) và báo cáo LaTeX nội bộ (`report_cs313.tex`) được ignore để repository public gọn hơn.
-
 ## Chạy Pipeline Dữ Liệu
 
 Cài dependency:
@@ -109,17 +107,3 @@ Các trang chính:
 | DELETE | `/api/history/all` | Xóa toàn bộ lịch sử |
 | GET | `/api/pipeline/status` | Trạng thái scheduler |
 | POST | `/api/pipeline/run` | Trigger pipeline placeholder |
-
-## Chính Sách Đánh Giá
-
-- Không dùng random split cho time-series.
-- Train/validation nằm trong giai đoạn 2015-2022.
-- Future holdout 2023-2025 chỉ dùng để đánh giá cuối.
-- Không dùng SMOTE/ADASYN trên chuỗi thời gian để tránh leakage.
-- Mục tiêu dự báo là crop stress response, không phải ngưỡng salinity đơn biến.
-
-## Ghi Chú Repository
-
-- Demo là local-only, không yêu cầu deploy cloud.
-- SQLite history, pipeline status và log là runtime state, không commit.
-- Model/data artifact lớn được ignore để tránh churn khi export lại; chỉ commit có chủ đích khi cần tái tạo demo.
