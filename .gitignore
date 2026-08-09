@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment and credentials
+.env
+*.env
+~/.config/earthengine/
+~/.copernicusmarine/
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Agent/private workspace context
+AGENTS.md
+CLAUDE.md
+**/AGENTS.md
+**/CLAUDE.md
+.claude/
+**/.claude/
+.agents/
+**/.agents/
+skills-lock.json
+**/skills-lock.json
+Strategy.md
+
+# Internal report source
+report_cs313.tex
+
+# Logs and local runtime state
+*.log
+logs/
+saltyseq-demo/backend/data/predictions.db
+saltyseq-demo/backend/data/pipeline_status.json
+saltyseq-demo/backend/data/pipeline_runs.log
+
+# SaltySeq demo local artifacts.
+# Keep these ignored so retraining/exporting does not accidentally churn large
+# files; the current demo artifacts can still be tracked intentionally.
+saltyseq-demo/backend/data/merged_final.csv
+saltyseq-demo/backend/models/xgboost_model.json
+saltyseq-demo/backend/models/scaler.pkl
+saltyseq-demo/frontend/assets/*.jpg
+saltyseq-demo/frontend/assets/*.png
+saltyseq-demo/*.jpg
+saltyseq-demo/*.png
