@@ -1,8 +1,6 @@
 # SaltySeq
 
-SaltySeq là đồ án môn học **CS313 - Data Mining** tại UIT, xây dựng pipeline dự báo căng thẳng cây trồng do xâm nhập mặn tại 5 trạm quan trắc ở Bến Tre, ĐBSCL. Dự án kết hợp dữ liệu vệ tinh, thời tiết, đất, độ mặn, mô hình XGBoost và Sequential Pattern Mining để tạo một demo web phục vụ trình bày học thuật.
-
-Thông tin thành viên nhóm được giữ trong báo cáo LaTeX nội bộ và không public trên repository.
+SaltySeq là đồ án xây dựng pipeline dự báo căng thẳng cây trồng do xâm nhập mặn tại 5 trạm quan trắc ở Bến Tre, ĐBSCL. Dự án kết hợp dữ liệu vệ tinh, thời tiết, đất, độ mặn, mô hình XGBoost và Sequential Pattern Mining để tạo một demo web phục vụ trình bày học thuật.
 
 ## Mục Tiêu
 
